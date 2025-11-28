@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AutoCompleteTextView</string>
+    <string name="month">Wybierz miesiąc: </string>
+    <string name="months">Wybierz kilka miesiący(po przecinku): </string>
+</resources>
